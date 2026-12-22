@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace>Kanban.Domain.Kanban</RootNamespace>
+  </PropertyGroup>
+</Project>
